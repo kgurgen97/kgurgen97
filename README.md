@@ -32,8 +32,8 @@ My research interests span computational and molecular approaches to studying ge
 - [Google Scholar](https://scholar.google.com/citations?user=DuHngykAAAAJ)
 - [ORCID](https://orcid.org/0009-0005-5509-2576)
 - [LinkedIn](https://www.linkedin.com/in/gurgen-karapetyan-172612274/)
-- 
-##  projects
+- [Website](https://gurgenkarapetyan.is-a.dev/)
+## Projects
 
 ### [Lactobacilli oxidative-stress genomics](https://github.com/kgurgen97/lactobacilli-oxidative-stress-genomics)
 
